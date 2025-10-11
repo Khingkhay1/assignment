@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Loan Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Loan Calculator</h1>
+    <div class="input-group">
+      <label for="amount">Loan Amount (₦)</label>
+      <input type="number" id="amount" placeholder="Enter loan amount">
+    </div>
+
+    <div class="input-group">
+      <label for="interest">Interest Rate (%)</label>
+      <input type="number" id="interest" placeholder="Enter interest rate">
+    </div>
+
+    <div class="input-group">
+      <label for="years">Term (Years)</label>
+      <input type="number" id="years" placeholder="Enter number of years">
+    </div>
+
+    <div class="result">
+      <h2>Monthly Payment: <span id="payment">₦0.00</span></h2>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
